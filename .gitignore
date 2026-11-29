@@ -1,0 +1,22 @@
+# Python environment
+.venv/
+venv/
+**/.venv/
+__pycache__/
+*.py[cod]
+
+# Data files - keep raw and processed datasets local
+data/raw/
+data/processed/
+
+# Environment secrets
+.env
+.env.*
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Editor and system files
+.vscode/
+.DS_Store
+Thumbs.db
